@@ -1,0 +1,77 @@
+{
+ "v": 1,
+ "apps": [
+  {
+   "package": "com.anezium.rokidbus.phone",
+   "name": "Rokid Nexus (phone)",
+   "versionCode": 20613,
+   "label": "sam-13",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/phone-20613.apk",
+   "sha256": "da78b6c11f3a247ca9ff8aa4e107fa6817f0adce9a7349fab03bcd67962a778f",
+   "notes": "Updates without Hi Rokid"
+  },
+  {
+   "package": "com.anezium.rokidbus.glasses",
+   "name": "Rokid Nexus (glasses)",
+   "versionCode": 20613,
+   "label": "sam-13",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/glasses-20613.apk",
+   "sha256": "07ff29ffa1967c9b70e423c061e4f54fa248d962bd7115b6c5e582f92b6dedcd",
+   "notes": "Updates itself over Wi-Fi"
+  },
+  {
+   "package": "com.anezium.rokidbus.plugin.assistant",
+   "name": "Assistant",
+   "versionCode": 30,
+   "label": "1.5.5-sam6",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/assistant-30.apk",
+   "sha256": "f27535403bad628ccd0ddb116611e97ff257c2b2e0683274b888d5077f779fa8",
+   "notes": "Calls, phone functions, place alerts"
+  },
+  {
+   "package": "com.anezium.rokidbus.plugin.meeting",
+   "name": "Meeting notes",
+   "versionCode": 1,
+   "label": "0.1.0",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/meeting-1.apk",
+   "sha256": "987dc1805c4d9ef47ed60f5f12db5b59a10b8b40a362a7fcb077e01579d37ed7",
+   "notes": "Records with both microphones and writes the minutes"
+  },
+  {
+   "package": "com.anezium.rokidbus.plugin.relay",
+   "name": "Relay",
+   "versionCode": 19,
+   "label": "1.4.2-sam2",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/relay-19.apk",
+   "sha256": "c7104c4a1569b87ee148b8a6dac1711cca5ca90e437bfed162de88dc2419cbd7",
+   "notes": "Dictated replies wait for Send"
+  },
+  {
+   "package": "com.anezium.rokidbus.plugin.translate",
+   "name": "Translate",
+   "versionCode": 2,
+   "label": "0.1.1",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/translate-2.apk",
+   "sha256": "619437a3e6710473f6b4c7f82328b1f594443ceaf501dff746001537d06262a2",
+   "notes": "Ends when it is closed"
+  },
+  {
+   "package": "com.anezium.rokidbus.plugin.nav",
+   "name": "Navigation",
+   "versionCode": 4,
+   "label": "0.3.0",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/nav-4.apk",
+   "sha256": "7d0f5d3222b87a7571eefab0bd94d949f2aab8c6a0f70782bff942e46e3f160f",
+   "notes": ""
+  },
+  {
+   "package": "com.anezium.rokidbus.plugin.media",
+   "name": "Media Deck",
+   "versionCode": 5,
+   "label": "1.0.4",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/media-5.apk",
+   "sha256": "3884363dad04a042c9ab813f4dc8db64b1677298bfcdb92ceb8c37da7d991c33",
+   "notes": ""
+  }
+ ]
+}
