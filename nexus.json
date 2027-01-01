@@ -4,29 +4,29 @@
   {
    "package": "com.anezium.rokidbus.phone",
    "name": "Rokid Nexus (phone)",
-   "versionCode": 20613,
-   "label": "sam-13",
-   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/phone-20613.apk",
-   "sha256": "da78b6c11f3a247ca9ff8aa4e107fa6817f0adce9a7349fab03bcd67962a778f",
-   "notes": "Updates without Hi Rokid"
+   "versionCode": 20614,
+   "label": "sam-14",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/phone-20614.apk",
+   "sha256": "2b5f7313dda63c5bad908aa721ae7a213fba341207435c93eed488cd680291cf",
+   "notes": "Goes with the glasses update"
   },
   {
    "package": "com.anezium.rokidbus.glasses",
    "name": "Rokid Nexus (glasses)",
-   "versionCode": 20613,
-   "label": "sam-13",
-   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/glasses-20613.apk",
-   "sha256": "07ff29ffa1967c9b70e423c061e4f54fa248d962bd7115b6c5e582f92b6dedcd",
-   "notes": "Updates itself over Wi-Fi"
+   "versionCode": 20614,
+   "label": "sam-14",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/glasses-20614.apk",
+   "sha256": "0a2512eaa12cce645ed8f8a0f3f93e7a83e8a719e813a71ee80c88344c00d895",
+   "notes": "A head shake ends the Assistant"
   },
   {
    "package": "com.anezium.rokidbus.plugin.assistant",
    "name": "Assistant",
-   "versionCode": 30,
-   "label": "1.5.5-sam6",
-   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/assistant-30.apk",
-   "sha256": "f27535403bad628ccd0ddb116611e97ff257c2b2e0683274b888d5077f779fa8",
-   "notes": "Calls, phone functions, place alerts"
+   "versionCode": 31,
+   "label": "1.5.5-sam7",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/assistant-31.apk",
+   "sha256": "ae8ffe09cdeeae6912c4f791fbe530d7e6922c91b2554016ca022d54165082e4",
+   "notes": "Finds Maps under every name, clearer directions"
   },
   {
    "package": "com.anezium.rokidbus.plugin.meeting",
