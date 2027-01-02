@@ -4,20 +4,20 @@
   {
    "package": "com.anezium.rokidbus.phone",
    "name": "Rokid Nexus (phone)",
-   "versionCode": 20614,
-   "label": "sam-14",
-   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/phone-20614.apk",
-   "sha256": "2b5f7313dda63c5bad908aa721ae7a213fba341207435c93eed488cd680291cf",
-   "notes": "Goes with the glasses update"
+   "versionCode": 20615,
+   "label": "sam-15",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/phone-20615.apk",
+   "sha256": "1cc1d87703b3bb084904a7e67f3ee13b50ac45d7403b6f08cacf1a61fc5a7358",
+   "notes": "Choose the glasses Wi-Fi, Update all, logs for Claude"
   },
   {
    "package": "com.anezium.rokidbus.glasses",
    "name": "Rokid Nexus (glasses)",
-   "versionCode": 20614,
-   "label": "sam-14",
-   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/glasses-20614.apk",
-   "sha256": "0a2512eaa12cce645ed8f8a0f3f93e7a83e8a719e813a71ee80c88344c00d895",
-   "notes": "A head shake ends the Assistant"
+   "versionCode": 20615,
+   "label": "sam-15",
+   "url": "https://raw.githubusercontent.com/CommandCenter-Sam/command-center/nexus/apk/glasses-20615.apk",
+   "sha256": "93ec551cbb4c8bcd0164babb8deace01409523455f3869cd0c0f35ea75db6ae9",
+   "notes": "Joins the Wi-Fi chosen on the phone"
   },
   {
    "package": "com.anezium.rokidbus.plugin.assistant",
